@@ -26,7 +26,8 @@ Add any file from `samples` on Home. These results assume the starting conversio
 | workspace-agreement-business-changes.docx | For SMT approval. No need for legal approval |
 | eor-agreement-wrong-figures.docx | For correction |
 | parking-agreement-wrong-entity.pdf | For correction |
-| client-paper-master-services.pdf | For legal approval |
+| client-paper-master-services.pdf | For legal approval, with a full report |
+| addendum-no-template (.pdf, .docx) | No template exists, so every provision is read and compared with the usual positions |
 | accreditation-questionnaire.xlsx | Routine answers filled in, two for legal approval |
 | small-claims-summons.pdf | Opens in Civil cases with the due date and referral email |
 | prosecutor-subpoena.pdf | Opens in Criminal cases with the first steps and referral email |
