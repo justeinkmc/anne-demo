@@ -55,7 +55,7 @@ ANNE is not connected to ERP, OSP or Outlook. Export a file from them and import
 
 ## Limits
 
-- ANNE does not send email. It saves an `.eml` draft with the files attached, to open in a desktop mail app.
+- ANNE does not send email. **Open in email app** passes the message and its files to your mail app through the Share menu (Safari, phones, and Chrome on a Mac for PDFs), or as an `.eml` file on Windows. Where a browser cannot attach files, it opens the message and downloads the files for you to drag in.
 - Scans and photos are read by text recognition. Always compare names, dates and amounts with the original. Scans are not read when `index.html` is opened from a folder.
 - Answers in Ask are general and prepared in advance. They need review by a lawyer before use on a real matter.
 - Conversion rates are placeholders.
