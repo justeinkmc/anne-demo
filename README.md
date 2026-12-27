@@ -6,7 +6,7 @@ A demonstration dashboard that triages legal requests. It checks contracts, ques
 
 ## Put it on GitHub Pages
 
-1. Create a repository and upload `index.html`, `README.md`, the `ocr` folder and the `samples` folder.
+1. Create a repository and upload `index.html`, `README.md`, the `ocr` folder, the `samples` folder and the `extension` folder.
 2. Open **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
 3. Open the link GitHub gives you.
 
@@ -56,6 +56,7 @@ ANNE is not connected to ERP, OSP or Outlook. Export a file from them and import
 ## Limits
 
 - ANNE does not send email. It opens the message in Outlook or Gmail in the browser, in the default email app, or in the Share menu. Websites cannot attach files to Outlook or Gmail, so ANNE saves the report to Downloads for the user to attach. **Email file** saves an `.eml` with the attachments inside.
+- **ANNE Mail extension** (Chrome and Edge, optional): attaches the files in Outlook on the web or Gmail. Get it in **Settings > Mail extension**. It works only on the address listed in its `manifest.json` and `background.js`, so change both if you host the site elsewhere. It keeps the files in memory until the message takes them, for up to ten minutes, and never presses Send.
 - **Clear records** under Matters, Files or Settings deletes what the browser remembers.
 - Scans and photos are read by text recognition. Always compare names, dates and amounts with the original. Scans are not read when `index.html` is opened from a folder.
 - Answers in Ask are general and prepared in advance. They need review by a lawyer before use on a real matter.
