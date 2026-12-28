@@ -57,6 +57,7 @@ ANNE is not connected to ERP, OSP or Outlook. Export a file from them and import
 
 - ANNE does not send email. It opens the message in Outlook or Gmail in the browser, in the default email app, or in the Share menu. Websites cannot attach files to Outlook or Gmail, so ANNE saves the report to Downloads for the user to attach. **Email file** saves an `.eml` with the attachments inside.
 - **ANNE Mail extension** (Chrome and Edge, optional): attaches the files in Outlook on the web or Gmail. Get it in **Settings > Mail extension**. It works only on the address listed in its `manifest.json` and `background.js`, so change both if you host the site elsewhere. It keeps the files in memory until the message takes them, for up to ten minutes, and never presses Send.
+- **Clients** shows one view of a client. The records in `src/clients.js` are invented, and the ERP and OSP connection is simulated. A live version needs a secure server that calls those systems for the signed-in user. Do not put keys or real records in this site.
 - **Clear records** under Matters, Files or Settings deletes what the browser remembers.
 - Scans and photos are read by text recognition. Always compare names, dates and amounts with the original. Scans are not read when `index.html` is opened from a folder.
 - Answers in Ask are general and prepared in advance. They need review by a lawyer before use on a real matter.
